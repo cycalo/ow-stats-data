@@ -1,110 +1,110 @@
 {
-  "lastUpdated": "2026-11-15T08:34:31.221029",
+  "lastUpdated": "2026-11-22T08:58:14.664230",
   "source": "Blizzard Entertainment Official Stats",
-  "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Europe&role=All&rq=2&tier=All",
+  "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Europe&role=All&rq=1&tier=All",
   "region": "Europe",
   "regions": {
     "Europe": {
-      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Europe&role=All&rq=2&tier=All",
+      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Europe&role=All&rq=1&tier=All",
       "roles": {
         "Tank": [
           {
             "name": "D.Mon",
             "winRate": "47.7%",
-            "pickRate": "3%",
-            "banRate": "8.1%"
+            "pickRate": "2.7%",
+            "banRate": "6.9%"
           },
           {
             "name": "D.Va",
-            "winRate": "45.6%",
+            "winRate": "45.5%",
             "pickRate": "5.7%",
-            "banRate": "5.7%"
+            "banRate": "5.5%"
           },
           {
             "name": "Domina",
             "winRate": "52.6%",
-            "pickRate": "5.2%",
-            "banRate": "5.7%"
+            "pickRate": "5.3%",
+            "banRate": "5.9%"
           },
           {
             "name": "Doomfist",
             "winRate": "52.2%",
-            "pickRate": "7.7%",
-            "banRate": "35.6%"
+            "pickRate": "7.6%",
+            "banRate": "35.8%"
           },
           {
             "name": "Hazard",
-            "winRate": "52.1%",
+            "winRate": "52.3%",
             "pickRate": "3.6%",
-            "banRate": "3.9%"
+            "banRate": "4%"
           },
           {
             "name": "Junker Queen",
-            "winRate": "54.7%",
-            "pickRate": "5.7%",
-            "banRate": "2.6%"
+            "winRate": "54.6%",
+            "pickRate": "5.9%",
+            "banRate": "2.8%"
           },
           {
             "name": "Mauga",
-            "winRate": "48.4%",
-            "pickRate": "4.3%",
-            "banRate": "11.1%"
+            "winRate": "48.2%",
+            "pickRate": "4.4%",
+            "banRate": "11.5%"
           },
           {
             "name": "Orisa",
-            "winRate": "45%",
-            "pickRate": "11.3%",
-            "banRate": "15.9%"
+            "winRate": "45.1%",
+            "pickRate": "11.4%",
+            "banRate": "16%"
           },
           {
             "name": "Ramattra",
-            "winRate": "47.3%",
-            "pickRate": "7.3%",
+            "winRate": "47.1%",
+            "pickRate": "7.2%",
             "banRate": "7%"
           },
           {
             "name": "Reinhardt",
-            "winRate": "53.1%",
-            "pickRate": "13.9%",
-            "banRate": "3.6%"
+            "winRate": "53.2%",
+            "pickRate": "14.1%",
+            "banRate": "3.7%"
           },
           {
             "name": "Roadhog",
-            "winRate": "48.5%",
-            "pickRate": "8.6%",
-            "banRate": "12.5%"
+            "winRate": "48.4%",
+            "pickRate": "8.5%",
+            "banRate": "12.2%"
           },
           {
             "name": "Sigma",
-            "winRate": "48.3%",
+            "winRate": "48.5%",
             "pickRate": "8.7%",
-            "banRate": "3.1%"
+            "banRate": "3.2%"
           },
           {
             "name": "Winston",
-            "winRate": "52%",
-            "pickRate": "7.6%",
-            "banRate": "15%"
+            "winRate": "52.1%",
+            "pickRate": "7.5%",
+            "banRate": "15.5%"
           },
           {
             "name": "Wrecking Ball",
-            "winRate": "49%",
+            "winRate": "48.7%",
             "pickRate": "3%",
             "banRate": "10%"
           },
           {
             "name": "Zarya",
             "winRate": "46.6%",
-            "pickRate": "4.4%",
+            "pickRate": "4.5%",
             "banRate": "37.1%"
           }
         ],
         "Damage": [
           {
             "name": "Anran",
-            "winRate": "50.4%",
+            "winRate": "50.3%",
             "pickRate": "7.1%",
-            "banRate": "26%"
+            "banRate": "25.7%"
           },
           {
             "name": "Ashe",
@@ -116,119 +116,119 @@
             "name": "Bastion",
             "winRate": "44.1%",
             "pickRate": "10%",
-            "banRate": "4.3%"
+            "banRate": "4%"
           },
           {
             "name": "Cassidy",
             "winRate": "46.3%",
             "pickRate": "15%",
-            "banRate": "7.8%"
+            "banRate": "7.7%"
           },
           {
             "name": "Echo",
-            "winRate": "49.3%",
-            "pickRate": "4.7%",
+            "winRate": "49.6%",
+            "pickRate": "4.8%",
             "banRate": "0.6%"
           },
           {
             "name": "Emre",
-            "winRate": "46.6%",
-            "pickRate": "4.5%",
+            "winRate": "46.7%",
+            "pickRate": "4.4%",
             "banRate": "0.1%"
           },
           {
             "name": "Freja",
             "winRate": "48.3%",
             "pickRate": "5.5%",
-            "banRate": "9.1%"
+            "banRate": "9.3%"
           },
           {
             "name": "Genji",
             "winRate": "53.7%",
-            "pickRate": "14.7%",
-            "banRate": "13.1%"
+            "pickRate": "14.8%",
+            "banRate": "13.3%"
           },
           {
             "name": "Hanzo",
             "winRate": "50.1%",
-            "pickRate": "10.4%",
-            "banRate": "2.6%"
+            "pickRate": "10.5%",
+            "banRate": "2.7%"
           },
           {
             "name": "Junkrat",
-            "winRate": "51.1%",
+            "winRate": "51%",
             "pickRate": "12.5%",
-            "banRate": "9.1%"
+            "banRate": "9.3%"
           },
           {
             "name": "Mei",
             "winRate": "50.7%",
             "pickRate": "9.4%",
-            "banRate": "7.8%"
+            "banRate": "7.9%"
           },
           {
             "name": "Pharah",
-            "winRate": "52.8%",
+            "winRate": "53.2%",
             "pickRate": "5.5%",
-            "banRate": "14%"
+            "banRate": "14.3%"
           },
           {
             "name": "Reaper",
-            "winRate": "51.5%",
+            "winRate": "51.4%",
             "pickRate": "9.4%",
             "banRate": "2.1%"
           },
           {
             "name": "Shion",
-            "winRate": "49%",
+            "winRate": "49.1%",
             "pickRate": "7.3%",
             "banRate": "0.5%"
           },
           {
             "name": "Sierra",
             "winRate": "50%",
-            "pickRate": "15.5%",
-            "banRate": "21.7%"
+            "pickRate": "15.4%",
+            "banRate": "21.8%"
           },
           {
             "name": "Sojourn",
-            "winRate": "45%",
-            "pickRate": "11.5%",
+            "winRate": "45.1%",
+            "pickRate": "11.4%",
             "banRate": "0.6%"
           },
           {
             "name": "Soldier: 76",
-            "winRate": "47.3%",
+            "winRate": "47.1%",
             "pickRate": "14%",
             "banRate": "0.4%"
           },
           {
             "name": "Symmetra",
-            "winRate": "50%",
+            "winRate": "49.9%",
             "pickRate": "2.7%",
-            "banRate": "1.6%"
+            "banRate": "1.7%"
           },
           {
             "name": "Torbjörn",
-            "winRate": "52.6%",
-            "pickRate": "6.5%",
+            "winRate": "52.5%",
+            "pickRate": "6.6%",
             "banRate": "1.2%"
           },
           {
             "name": "Tracer",
-            "winRate": "50.6%",
-            "pickRate": "8.5%",
-            "banRate": "9.6%"
+            "winRate": "50.7%",
+            "pickRate": "8.4%",
+            "banRate": "9.9%"
           },
           {
             "name": "Vendetta",
-            "winRate": "53.1%",
-            "pickRate": "6.2%",
-            "banRate": "23.1%"
+            "winRate": "53%",
+            "pickRate": "5.9%",
+            "banRate": "22.6%"
           },
           {
             "name": "Venture",
-            "winRate": "52.3%",
+            "winRate": "52.4%",
             "pickRate": "2.6%",
             "banRate": "0.5%"
           },
@@ -236,178 +236,178 @@
             "name": "Widowmaker",
             "winRate": "50.6%",
             "pickRate": "7%",
-            "banRate": "14.4%"
+            "banRate": "14.7%"
           }
         ],
         "Support": [
           {
             "name": "Ana",
-            "winRate": "46.6%",
+            "winRate": "46.7%",
             "pickRate": "25.1%",
-            "banRate": "10.8%"
+            "banRate": "10.7%"
           },
           {
             "name": "Baptiste",
             "winRate": "45.7%",
-            "pickRate": "4.5%",
+            "pickRate": "4.6%",
             "banRate": "0.1%"
           },
           {
             "name": "Brigitte",
             "winRate": "53.7%",
-            "pickRate": "5.4%",
-            "banRate": "0.5%"
+            "pickRate": "5.5%",
+            "banRate": "0.6%"
           },
           {
             "name": "Doctrine",
-            "winRate": "49.4%",
-            "pickRate": "14.6%",
-            "banRate": "2.1%"
+            "winRate": "49.5%",
+            "pickRate": "13.6%",
+            "banRate": "1.8%"
           },
           {
             "name": "Illari",
-            "winRate": "51.6%",
+            "winRate": "51.4%",
             "pickRate": "4.6%",
             "banRate": "0.1%"
           },
           {
             "name": "Jetpack Cat",
-            "winRate": "48.2%",
-            "pickRate": "4.9%",
-            "banRate": "27.6%"
+            "winRate": "48.1%",
+            "pickRate": "4.8%",
+            "banRate": "26.8%"
           },
           {
             "name": "Juno",
-            "winRate": "51.2%",
-            "pickRate": "13.8%",
+            "winRate": "51.1%",
+            "pickRate": "14.1%",
             "banRate": "0.2%"
           },
           {
             "name": "Kiriko",
             "winRate": "46.7%",
-            "pickRate": "25.8%",
-            "banRate": "3.1%"
+            "pickRate": "26.2%",
+            "banRate": "3.2%"
           },
           {
             "name": "Lifeweaver",
-            "winRate": "48.9%",
-            "pickRate": "12.4%",
-            "banRate": "0.6%"
+            "winRate": "49%",
+            "pickRate": "12.6%",
+            "banRate": "0.8%"
           },
           {
             "name": "Lúcio",
-            "winRate": "51.6%",
-            "pickRate": "5.3%",
+            "winRate": "51.4%",
+            "pickRate": "5.2%",
             "banRate": "0.5%"
           },
           {
             "name": "Mercy",
             "winRate": "50.1%",
-            "pickRate": "17.2%",
+            "pickRate": "17.5%",
             "banRate": "9.2%"
           },
           {
             "name": "Mizuki",
             "winRate": "50.5%",
             "pickRate": "10.3%",
-            "banRate": "3.2%"
+            "banRate": "3.1%"
           },
           {
             "name": "Moira",
-            "winRate": "50.3%",
-            "pickRate": "30.3%",
-            "banRate": "8.1%"
+            "winRate": "50.2%",
+            "pickRate": "30.4%",
+            "banRate": "8.6%"
           },
           {
             "name": "Sombra",
             "winRate": "49.4%",
-            "pickRate": "9.2%",
-            "banRate": "7.3%"
+            "pickRate": "8.8%",
+            "banRate": "6.4%"
           },
           {
             "name": "Wuyang",
-            "winRate": "51%",
-            "pickRate": "5%",
+            "winRate": "50.8%",
+            "pickRate": "4.8%",
             "banRate": "0.1%"
           },
           {
             "name": "Zenyatta",
-            "winRate": "53.6%",
-            "pickRate": "11.5%",
-            "banRate": "2.6%"
+            "winRate": "53.7%",
+            "pickRate": "11.9%",
+            "banRate": "2.7%"
           }
         ]
       }
     },
     "Americas": {
-      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Americas&role=All&rq=2&tier=All",
+      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Americas&role=All&rq=1&tier=All",
       "roles": {
         "Tank": [
           {
             "name": "D.Mon",
-            "winRate": "47.9%",
-            "pickRate": "3.3%",
-            "banRate": "9%"
+            "winRate": "47.8%",
+            "pickRate": "3.1%",
+            "banRate": "7.9%"
           },
           {
             "name": "D.Va",
-            "winRate": "45.1%",
-            "pickRate": "5.5%",
+            "winRate": "45%",
+            "pickRate": "5.4%",
             "banRate": "3.2%"
           },
           {
             "name": "Domina",
-            "winRate": "52.5%",
-            "pickRate": "5.3%",
-            "banRate": "5.7%"
+            "winRate": "52.7%",
+            "pickRate": "5.4%",
+            "banRate": "6%"
           },
           {
             "name": "Doomfist",
-            "winRate": "52.2%",
-            "pickRate": "7.5%",
-            "banRate": "32.8%"
+            "winRate": "52.3%",
+            "pickRate": "7.4%",
+            "banRate": "33.6%"
           },
           {
             "name": "Hazard",
-            "winRate": "51.6%",
-            "pickRate": "3.2%",
+            "winRate": "51.5%",
+            "pickRate": "3.3%",
             "banRate": "2.6%"
           },
           {
             "name": "Junker Queen",
-            "winRate": "55%",
-            "pickRate": "6.4%",
-            "banRate": "2.8%"
+            "winRate": "54.7%",
+            "pickRate": "6.3%",
+            "banRate": "3.2%"
           },
           {
             "name": "Mauga",
-            "winRate": "48.7%",
+            "winRate": "48.5%",
             "pickRate": "4.3%",
-            "banRate": "12.7%"
+            "banRate": "13.2%"
           },
           {
             "name": "Orisa",
-            "winRate": "44.5%",
+            "winRate": "44.6%",
             "pickRate": "11.1%",
-            "banRate": "13.3%"
+            "banRate": "13.4%"
           },
           {
             "name": "Ramattra",
-            "winRate": "47.5%",
-            "pickRate": "8.3%",
+            "winRate": "47.3%",
+            "pickRate": "8.1%",
             "banRate": "7.8%"
           },
           {
             "name": "Reinhardt",
-            "winRate": "53.7%",
-            "pickRate": "13.5%",
+            "winRate": "53.9%",
+            "pickRate": "13.6%",
             "banRate": "3.2%"
           },
           {
             "name": "Roadhog",
-            "winRate": "48.6%",
-            "pickRate": "8.1%",
-            "banRate": "15.3%"
+            "winRate": "48.5%",
+            "pickRate": "8%",
+            "banRate": "15%"
           },
           {
             "name": "Sigma",
@@ -417,52 +417,52 @@
           },
           {
             "name": "Winston",
-            "winRate": "51.3%",
-            "pickRate": "7.9%",
-            "banRate": "12.9%"
+            "winRate": "51.4%",
+            "pickRate": "8%",
+            "banRate": "13.4%"
           },
           {
             "name": "Wrecking Ball",
-            "winRate": "49.5%",
-            "pickRate": "2.7%",
-            "banRate": "8.3%"
+            "winRate": "49.4%",
+            "pickRate": "2.8%",
+            "banRate": "8.1%"
           },
           {
             "name": "Zarya",
-            "winRate": "46.2%",
-            "pickRate": "4.3%",
-            "banRate": "39.2%"
+            "winRate": "46.3%",
+            "pickRate": "4.4%",
+            "banRate": "38.9%"
           }
         ],
         "Damage": [
           {
             "name": "Anran",
-            "winRate": "50.5%",
-            "pickRate": "7.4%",
-            "banRate": "30.7%"
+            "winRate": "50.4%",
+            "pickRate": "7.5%",
+            "banRate": "30.3%"
           },
           {
             "name": "Ashe",
-            "winRate": "49.2%",
-            "pickRate": "8.1%",
-            "banRate": "1.2%"
+            "winRate": "49.3%",
+            "pickRate": "8.3%",
+            "banRate": "1.1%"
           },
           {
             "name": "Bastion",
-            "winRate": "43.9%",
-            "pickRate": "10.6%",
-            "banRate": "3.7%"
+            "winRate": "43.7%",
+            "pickRate": "10.5%",
+            "banRate": "3.6%"
           },
           {
             "name": "Cassidy",
             "winRate": "46.2%",
             "pickRate": "14.9%",
-            "banRate": "7.8%"
+            "banRate": "7.7%"
           },
           {
             "name": "Echo",
-            "winRate": "49.6%",
-            "pickRate": "4.7%",
+            "winRate": "49.7%",
+            "pickRate": "4.8%",
             "banRate": "0.6%"
           },
           {
@@ -473,15 +473,15 @@
           },
           {
             "name": "Freja",
-            "winRate": "47.5%",
+            "winRate": "47.7%",
             "pickRate": "4.9%",
-            "banRate": "7.1%"
+            "banRate": "7.3%"
           },
           {
             "name": "Genji",
             "winRate": "53.4%",
             "pickRate": "14.3%",
-            "banRate": "9.6%"
+            "banRate": "9.9%"
           },
           {
             "name": "Hanzo",
@@ -491,39 +491,39 @@
           },
           {
             "name": "Junkrat",
-            "winRate": "51%",
-            "pickRate": "12.2%",
-            "banRate": "8.5%"
+            "winRate": "51.1%",
+            "pickRate": "12.3%",
+            "banRate": "8.8%"
           },
           {
             "name": "Mei",
             "winRate": "50.6%",
             "pickRate": "10.7%",
-            "banRate": "9.8%"
+            "banRate": "10%"
           },
           {
             "name": "Pharah",
             "winRate": "52.6%",
-            "pickRate": "5.3%",
-            "banRate": "7.6%"
+            "pickRate": "5.4%",
+            "banRate": "8%"
           },
           {
             "name": "Reaper",
-            "winRate": "51.3%",
+            "winRate": "51.2%",
             "pickRate": "10.4%",
-            "banRate": "2.4%"
+            "banRate": "2.5%"
           },
           {
             "name": "Shion",
-            "winRate": "49.2%",
-            "pickRate": "7.6%",
+            "winRate": "49.3%",
+            "pickRate": "7.4%",
             "banRate": "0.6%"
           },
           {
             "name": "Sierra",
             "winRate": "50.4%",
-            "pickRate": "15%",
-            "banRate": "24%"
+            "pickRate": "14.9%",
+            "banRate": "24.1%"
           },
           {
             "name": "Sojourn",
@@ -534,56 +534,56 @@
           {
             "name": "Soldier: 76",
             "winRate": "47.5%",
-            "pickRate": "14.4%",
+            "pickRate": "14.5%",
             "banRate": "0.4%"
           },
           {
             "name": "Symmetra",
-            "winRate": "50%",
+            "winRate": "50.1%",
             "pickRate": "3.5%",
-            "banRate": "3.1%"
+            "banRate": "3.2%"
           },
           {
             "name": "Torbjörn",
             "winRate": "52.6%",
-            "pickRate": "7.2%",
-            "banRate": "1.5%"
+            "pickRate": "7.3%",
+            "banRate": "1.6%"
           },
           {
             "name": "Tracer",
-            "winRate": "51.1%",
-            "pickRate": "9%",
-            "banRate": "10.6%"
+            "winRate": "51%",
+            "pickRate": "8.9%",
+            "banRate": "10.9%"
           },
           {
             "name": "Vendetta",
-            "winRate": "53.5%",
-            "pickRate": "6.5%",
-            "banRate": "25.3%"
+            "winRate": "53.4%",
+            "pickRate": "6.2%",
+            "banRate": "24.8%"
           },
           {
             "name": "Venture",
-            "winRate": "52.4%",
+            "winRate": "52.2%",
             "pickRate": "3%",
             "banRate": "0.6%"
           },
           {
             "name": "Widowmaker",
-            "winRate": "50.5%",
+            "winRate": "50.6%",
             "pickRate": "5.5%",
-            "banRate": "8.3%"
+            "banRate": "8.7%"
           }
         ],
         "Support": [
           {
             "name": "Ana",
-            "winRate": "46.6%",
+            "winRate": "46.7%",
             "pickRate": "23.3%",
-            "banRate": "12.3%"
+            "banRate": "12%"
           },
           {
             "name": "Baptiste",
-            "winRate": "45.2%",
+            "winRate": "45.5%",
             "pickRate": "4.7%",
             "banRate": "0.1%"
           },
@@ -591,55 +591,55 @@
             "name": "Brigitte",
             "winRate": "53%",
             "pickRate": "6.3%",
-            "banRate": "0.4%"
+            "banRate": "0.5%"
           },
           {
             "name": "Doctrine",
             "winRate": "49.6%",
-            "pickRate": "15%",
-            "banRate": "2.8%"
+            "pickRate": "14%",
+            "banRate": "2.5%"
           },
           {
             "name": "Illari",
-            "winRate": "51.4%",
+            "winRate": "51.2%",
             "pickRate": "4%",
             "banRate": "0.1%"
           },
           {
             "name": "Jetpack Cat",
-            "winRate": "47.8%",
+            "winRate": "47.9%",
             "pickRate": "4.4%",
-            "banRate": "30.5%"
+            "banRate": "29.5%"
           },
           {
             "name": "Juno",
-            "winRate": "51.2%",
-            "pickRate": "16.8%",
+            "winRate": "51.3%",
+            "pickRate": "17%",
             "banRate": "0.3%"
           },
           {
             "name": "Kiriko",
             "winRate": "46.2%",
-            "pickRate": "24.9%",
+            "pickRate": "25.3%",
             "banRate": "2.8%"
           },
           {
             "name": "Lifeweaver",
             "winRate": "49%",
-            "pickRate": "11.5%",
-            "banRate": "0.5%"
+            "pickRate": "11.6%",
+            "banRate": "0.6%"
           },
           {
             "name": "Lúcio",
-            "winRate": "51.3%",
+            "winRate": "51.1%",
             "pickRate": "5.5%",
-            "banRate": "0.4%"
+            "banRate": "0.5%"
           },
           {
             "name": "Mercy",
-            "winRate": "50.3%",
-            "pickRate": "15.5%",
-            "banRate": "5.9%"
+            "winRate": "50.4%",
+            "pickRate": "15.8%",
+            "banRate": "6%"
           },
           {
             "name": "Mizuki",
@@ -649,314 +649,314 @@
           },
           {
             "name": "Moira",
-            "winRate": "50.1%",
-            "pickRate": "31.2%",
-            "banRate": "5.5%"
+            "winRate": "50%",
+            "pickRate": "31.4%",
+            "banRate": "5.7%"
           },
           {
             "name": "Sombra",
-            "winRate": "49.8%",
-            "pickRate": "9.2%",
-            "banRate": "10.4%"
+            "winRate": "49.6%",
+            "pickRate": "8.9%",
+            "banRate": "9.2%"
           },
           {
             "name": "Wuyang",
-            "winRate": "51%",
-            "pickRate": "5%",
+            "winRate": "51.1%",
+            "pickRate": "4.9%",
             "banRate": "0.1%"
           },
           {
             "name": "Zenyatta",
-            "winRate": "53.9%",
-            "pickRate": "11.3%",
-            "banRate": "2%"
+            "winRate": "53.7%",
+            "pickRate": "11.5%",
+            "banRate": "2.2%"
           }
         ]
       }
     },
     "Asia": {
-      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Asia&role=All&rq=2&tier=All",
+      "sourceUrl": "https://overwatch.blizzard.com/en-us/rates/?input=PC&map=all-maps&region=Asia&role=All&rq=1&tier=All",
       "roles": {
         "Tank": [
           {
             "name": "D.Mon",
-            "winRate": "47.6%",
-            "pickRate": "3%",
-            "banRate": "7.2%"
+            "winRate": "47.3%",
+            "pickRate": "2.7%",
+            "banRate": "5.7%"
           },
           {
             "name": "D.Va",
-            "winRate": "45.7%",
-            "pickRate": "5%",
-            "banRate": "2.1%"
+            "winRate": "45.2%",
+            "pickRate": "4.9%",
+            "banRate": "2%"
           },
           {
             "name": "Domina",
-            "winRate": "53.1%",
-            "pickRate": "5.4%",
+            "winRate": "53.4%",
+            "pickRate": "5.5%",
             "banRate": "2.6%"
           },
           {
             "name": "Doomfist",
-            "winRate": "50.5%",
+            "winRate": "50.2%",
             "pickRate": "7%",
-            "banRate": "37.7%"
+            "banRate": "37.9%"
           },
           {
             "name": "Hazard",
-            "winRate": "51%",
-            "pickRate": "3.5%",
-            "banRate": "1%"
+            "winRate": "51.1%",
+            "pickRate": "3.7%",
+            "banRate": "1.1%"
           },
           {
             "name": "Junker Queen",
-            "winRate": "55.5%",
-            "pickRate": "10.4%",
-            "banRate": "15.9%"
+            "winRate": "55.2%",
+            "pickRate": "10.2%",
+            "banRate": "18.8%"
           },
           {
             "name": "Mauga",
-            "winRate": "47%",
-            "pickRate": "4.4%",
-            "banRate": "5.4%"
+            "winRate": "46.9%",
+            "pickRate": "4.6%",
+            "banRate": "5.2%"
           },
           {
             "name": "Orisa",
             "winRate": "47.3%",
-            "pickRate": "14%",
-            "banRate": "21.6%"
+            "pickRate": "14.1%",
+            "banRate": "21.8%"
           },
           {
             "name": "Ramattra",
-            "winRate": "48%",
-            "pickRate": "6.1%",
+            "winRate": "47.9%",
+            "pickRate": "5.9%",
             "banRate": "2.4%"
           },
           {
             "name": "Reinhardt",
-            "winRate": "52.2%",
-            "pickRate": "8.8%",
+            "winRate": "52.3%",
+            "pickRate": "9%",
             "banRate": "2.7%"
           },
           {
             "name": "Roadhog",
             "winRate": "44.9%",
-            "pickRate": "5.3%",
-            "banRate": "2.4%"
+            "pickRate": "5%",
+            "banRate": "2.3%"
           },
           {
             "name": "Sigma",
-            "winRate": "50.5%",
-            "pickRate": "9.6%",
+            "winRate": "50.6%",
+            "pickRate": "9.8%",
             "banRate": "2.8%"
           },
           {
             "name": "Winston",
-            "winRate": "51.2%",
+            "winRate": "51.3%",
             "pickRate": "10%",
-            "banRate": "12.4%"
+            "banRate": "12.2%"
           },
           {
             "name": "Wrecking Ball",
-            "winRate": "46.1%",
+            "winRate": "46.2%",
             "pickRate": "2.7%",
-            "banRate": "7.2%"
+            "banRate": "7%"
           },
           {
             "name": "Zarya",
-            "winRate": "47.3%",
+            "winRate": "47.4%",
             "pickRate": "4.8%",
-            "banRate": "30.8%"
+            "banRate": "30.9%"
           }
         ],
         "Damage": [
           {
             "name": "Anran",
-            "winRate": "50.2%",
-            "pickRate": "10.2%",
-            "banRate": "9.9%"
+            "winRate": "50.3%",
+            "pickRate": "10%",
+            "banRate": "9.6%"
           },
           {
             "name": "Ashe",
-            "winRate": "48.6%",
-            "pickRate": "6.6%",
+            "winRate": "48.9%",
+            "pickRate": "6.9%",
             "banRate": "0.3%"
           },
           {
             "name": "Bastion",
             "winRate": "45.5%",
-            "pickRate": "7.3%",
-            "banRate": "2.1%"
+            "pickRate": "7.2%",
+            "banRate": "2%"
           },
           {
             "name": "Cassidy",
-            "winRate": "46.6%",
-            "pickRate": "22.6%",
-            "banRate": "4.9%"
+            "winRate": "46.7%",
+            "pickRate": "22.3%",
+            "banRate": "4.7%"
           },
           {
             "name": "Echo",
-            "winRate": "49.3%",
-            "pickRate": "4.8%",
+            "winRate": "49.4%",
+            "pickRate": "5%",
             "banRate": "0.6%"
           },
           {
             "name": "Emre",
-            "winRate": "47.4%",
-            "pickRate": "4%",
+            "winRate": "47.6%",
+            "pickRate": "3.9%",
             "banRate": "0.1%"
           },
           {
             "name": "Freja",
-            "winRate": "48%",
+            "winRate": "47.8%",
             "pickRate": "3.7%",
-            "banRate": "6%"
+            "banRate": "5.9%"
           },
           {
             "name": "Genji",
-            "winRate": "51.8%",
-            "pickRate": "13%",
-            "banRate": "1.9%"
+            "winRate": "51.9%",
+            "pickRate": "13.6%",
+            "banRate": "2%"
           },
           {
             "name": "Hanzo",
             "winRate": "48.4%",
-            "pickRate": "4.3%",
+            "pickRate": "4.2%",
             "banRate": "0.3%"
           },
           {
             "name": "Junkrat",
             "winRate": "51.4%",
-            "pickRate": "7.6%",
-            "banRate": "2.6%"
+            "pickRate": "7.7%",
+            "banRate": "2.7%"
           },
           {
             "name": "Mei",
-            "winRate": "51.5%",
+            "winRate": "51.7%",
             "pickRate": "8.3%",
-            "banRate": "4.5%"
+            "banRate": "4.6%"
           },
           {
             "name": "Pharah",
             "winRate": "53.2%",
-            "pickRate": "5.5%",
-            "banRate": "48.3%"
+            "pickRate": "5.4%",
+            "banRate": "50%"
           },
           {
             "name": "Reaper",
-            "winRate": "53.4%",
-            "pickRate": "14.5%",
-            "banRate": "6.9%"
+            "winRate": "53%",
+            "pickRate": "14.4%",
+            "banRate": "6.5%"
           },
           {
             "name": "Shion",
-            "winRate": "49.6%",
-            "pickRate": "10.6%",
-            "banRate": "0.6%"
+            "winRate": "49.5%",
+            "pickRate": "10%",
+            "banRate": "0.5%"
           },
           {
             "name": "Sierra",
             "winRate": "50.2%",
-            "pickRate": "17.8%",
-            "banRate": "3.9%"
+            "pickRate": "17.6%",
+            "banRate": "4.2%"
           },
           {
             "name": "Sojourn",
-            "winRate": "45.1%",
-            "pickRate": "13.6%",
+            "winRate": "45.2%",
+            "pickRate": "14.8%",
             "banRate": "0.2%"
           },
           {
             "name": "Soldier: 76",
-            "winRate": "47.1%",
-            "pickRate": "7.4%",
+            "winRate": "47.3%",
+            "pickRate": "7.3%",
             "banRate": "0.2%"
           },
           {
             "name": "Symmetra",
             "winRate": "53.7%",
-            "pickRate": "4.2%",
-            "banRate": "4.2%"
+            "pickRate": "4.3%",
+            "banRate": "4.3%"
           },
           {
             "name": "Torbjörn",
             "winRate": "53.7%",
             "pickRate": "8%",
-            "banRate": "1.9%"
+            "banRate": "2%"
           },
           {
             "name": "Tracer",
             "winRate": "48.2%",
-            "pickRate": "13.8%",
-            "banRate": "6.2%"
+            "pickRate": "13.6%",
+            "banRate": "6.1%"
           },
           {
             "name": "Vendetta",
-            "winRate": "53.1%",
+            "winRate": "52.6%",
             "pickRate": "5.7%",
-            "banRate": "39%"
+            "banRate": "38.7%"
           },
           {
             "name": "Venture",
-            "winRate": "52.9%",
+            "winRate": "52.8%",
             "pickRate": "2.5%",
             "banRate": "0.3%"
           },
           {
             "name": "Widowmaker",
-            "winRate": "48.7%",
+            "winRate": "48.5%",
             "pickRate": "3.6%",
-            "banRate": "1.6%"
+            "banRate": "1.7%"
           }
         ],
         "Support": [
           {
             "name": "Ana",
-            "winRate": "45.8%",
-            "pickRate": "27.8%",
-            "banRate": "5.5%"
+            "winRate": "46.1%",
+            "pickRate": "27.6%",
+            "banRate": "5.4%"
           },
           {
             "name": "Baptiste",
-            "winRate": "44.4%",
+            "winRate": "44.7%",
             "pickRate": "3%",
-            "banRate": "0.1%"
+            "banRate": "0%"
           },
           {
             "name": "Brigitte",
-            "winRate": "52.7%",
-            "pickRate": "8.4%",
-            "banRate": "0.6%"
+            "winRate": "52.8%",
+            "pickRate": "9%",
+            "banRate": "0.8%"
           },
           {
             "name": "Doctrine",
             "winRate": "50%",
-            "pickRate": "25.5%",
-            "banRate": "3.9%"
+            "pickRate": "23.6%",
+            "banRate": "3.3%"
           },
           {
             "name": "Illari",
-            "winRate": "52%",
-            "pickRate": "6%",
-            "banRate": "0.3%"
+            "winRate": "51.7%",
+            "pickRate": "5.5%",
+            "banRate": "0.2%"
           },
           {
             "name": "Jetpack Cat",
-            "winRate": "47.4%",
-            "pickRate": "4.3%",
-            "banRate": "40.1%"
+            "winRate": "47.1%",
+            "pickRate": "4.2%",
+            "banRate": "39.3%"
           },
           {
             "name": "Juno",
-            "winRate": "50.3%",
-            "pickRate": "7.6%",
+            "winRate": "50.5%",
+            "pickRate": "8.3%",
             "banRate": "0.1%"
           },
           {
             "name": "Kiriko",
-            "winRate": "48.9%",
-            "pickRate": "42.2%",
-            "banRate": "1.5%"
+            "winRate": "48.8%",
+            "pickRate": "43.5%",
+            "banRate": "1.3%"
           },
           {
             "name": "Lifeweaver",
@@ -966,45 +966,45 @@
           },
           {
             "name": "Lúcio",
-            "winRate": "49.2%",
-            "pickRate": "3.7%",
+            "winRate": "49.1%",
+            "pickRate": "4%",
             "banRate": "0.1%"
           },
           {
             "name": "Mercy",
             "winRate": "46.1%",
             "pickRate": "2.7%",
-            "banRate": "0.3%"
+            "banRate": "0.4%"
           },
           {
             "name": "Mizuki",
-            "winRate": "49.7%",
+            "winRate": "49.8%",
             "pickRate": "8.9%",
-            "banRate": "5.9%"
+            "banRate": "5.7%"
           },
           {
             "name": "Moira",
-            "winRate": "52.5%",
-            "pickRate": "26.8%",
-            "banRate": "3.2%"
+            "winRate": "52.4%",
+            "pickRate": "27.1%",
+            "banRate": "3.4%"
           },
           {
             "name": "Sombra",
-            "winRate": "49%",
-            "pickRate": "7.6%",
-            "banRate": "18.2%"
+            "winRate": "48.7%",
+            "pickRate": "7.1%",
+            "banRate": "15.2%"
           },
           {
             "name": "Wuyang",
-            "winRate": "51.3%",
+            "winRate": "51.4%",
             "pickRate": "7.8%",
             "banRate": "0.2%"
           },
           {
             "name": "Zenyatta",
-            "winRate": "53.1%",
-            "pickRate": "11.8%",
-            "banRate": "2.3%"
+            "winRate": "53%",
+            "pickRate": "11.9%",
+            "banRate": "2.6%"
           }
         ]
       }
@@ -1019,100 +1019,100 @@
       {
         "name": "D.Mon",
         "winRate": "47.7%",
-        "pickRate": "3%",
-        "banRate": "8.1%"
+        "pickRate": "2.7%",
+        "banRate": "6.9%"
       },
       {
         "name": "D.Va",
-        "winRate": "45.6%",
+        "winRate": "45.5%",
         "pickRate": "5.7%",
-        "banRate": "5.7%"
+        "banRate": "5.5%"
       },
       {
         "name": "Domina",
         "winRate": "52.6%",
-        "pickRate": "5.2%",
-        "banRate": "5.7%"
+        "pickRate": "5.3%",
+        "banRate": "5.9%"
       },
       {
         "name": "Doomfist",
         "winRate": "52.2%",
-        "pickRate": "7.7%",
-        "banRate": "35.6%"
+        "pickRate": "7.6%",
+        "banRate": "35.8%"
       },
       {
         "name": "Hazard",
-        "winRate": "52.1%",
+        "winRate": "52.3%",
         "pickRate": "3.6%",
-        "banRate": "3.9%"
+        "banRate": "4%"
       },
       {
         "name": "Junker Queen",
-        "winRate": "54.7%",
-        "pickRate": "5.7%",
-        "banRate": "2.6%"
+        "winRate": "54.6%",
+        "pickRate": "5.9%",
+        "banRate": "2.8%"
       },
       {
         "name": "Mauga",
-        "winRate": "48.4%",
-        "pickRate": "4.3%",
-        "banRate": "11.1%"
+        "winRate": "48.2%",
+        "pickRate": "4.4%",
+        "banRate": "11.5%"
       },
       {
         "name": "Orisa",
-        "winRate": "45%",
-        "pickRate": "11.3%",
-        "banRate": "15.9%"
+        "winRate": "45.1%",
+        "pickRate": "11.4%",
+        "banRate": "16%"
       },
       {
         "name": "Ramattra",
-        "winRate": "47.3%",
-        "pickRate": "7.3%",
+        "winRate": "47.1%",
+        "pickRate": "7.2%",
         "banRate": "7%"
       },
       {
         "name": "Reinhardt",
-        "winRate": "53.1%",
-        "pickRate": "13.9%",
-        "banRate": "3.6%"
+        "winRate": "53.2%",
+        "pickRate": "14.1%",
+        "banRate": "3.7%"
       },
       {
         "name": "Roadhog",
-        "winRate": "48.5%",
-        "pickRate": "8.6%",
-        "banRate": "12.5%"
+        "winRate": "48.4%",
+        "pickRate": "8.5%",
+        "banRate": "12.2%"
       },
       {
         "name": "Sigma",
-        "winRate": "48.3%",
+        "winRate": "48.5%",
         "pickRate": "8.7%",
-        "banRate": "3.1%"
+        "banRate": "3.2%"
       },
       {
         "name": "Winston",
-        "winRate": "52%",
-        "pickRate": "7.6%",
-        "banRate": "15%"
+        "winRate": "52.1%",
+        "pickRate": "7.5%",
+        "banRate": "15.5%"
       },
       {
         "name": "Wrecking Ball",
-        "winRate": "49%",
+        "winRate": "48.7%",
         "pickRate": "3%",
         "banRate": "10%"
       },
       {
         "name": "Zarya",
         "winRate": "46.6%",
-        "pickRate": "4.4%",
+        "pickRate": "4.5%",
         "banRate": "37.1%"
       }
     ],
     "Damage": [
       {
         "name": "Anran",
-        "winRate": "50.4%",
+        "winRate": "50.3%",
         "pickRate": "7.1%",
-        "banRate": "26%"
+        "banRate": "25.7%"
       },
       {
         "name": "Ashe",
@@ -1124,119 +1124,119 @@
         "name": "Bastion",
         "winRate": "44.1%",
         "pickRate": "10%",
-        "banRate": "4.3%"
+        "banRate": "4%"
       },
       {
         "name": "Cassidy",
         "winRate": "46.3%",
         "pickRate": "15%",
-        "banRate": "7.8%"
+        "banRate": "7.7%"
       },
       {
         "name": "Echo",
-        "winRate": "49.3%",
-        "pickRate": "4.7%",
+        "winRate": "49.6%",
+        "pickRate": "4.8%",
         "banRate": "0.6%"
       },
       {
         "name": "Emre",
-        "winRate": "46.6%",
-        "pickRate": "4.5%",
+        "winRate": "46.7%",
+        "pickRate": "4.4%",
         "banRate": "0.1%"
       },
       {
         "name": "Freja",
         "winRate": "48.3%",
         "pickRate": "5.5%",
-        "banRate": "9.1%"
+        "banRate": "9.3%"
       },
       {
         "name": "Genji",
         "winRate": "53.7%",
-        "pickRate": "14.7%",
-        "banRate": "13.1%"
+        "pickRate": "14.8%",
+        "banRate": "13.3%"
       },
       {
         "name": "Hanzo",
         "winRate": "50.1%",
-        "pickRate": "10.4%",
-        "banRate": "2.6%"
+        "pickRate": "10.5%",
+        "banRate": "2.7%"
       },
       {
         "name": "Junkrat",
-        "winRate": "51.1%",
+        "winRate": "51%",
         "pickRate": "12.5%",
-        "banRate": "9.1%"
+        "banRate": "9.3%"
       },
       {
         "name": "Mei",
         "winRate": "50.7%",
         "pickRate": "9.4%",
-        "banRate": "7.8%"
+        "banRate": "7.9%"
       },
       {
         "name": "Pharah",
-        "winRate": "52.8%",
+        "winRate": "53.2%",
         "pickRate": "5.5%",
-        "banRate": "14%"
+        "banRate": "14.3%"
       },
       {
         "name": "Reaper",
-        "winRate": "51.5%",
+        "winRate": "51.4%",
         "pickRate": "9.4%",
         "banRate": "2.1%"
       },
       {
         "name": "Shion",
-        "winRate": "49%",
+        "winRate": "49.1%",
         "pickRate": "7.3%",
         "banRate": "0.5%"
       },
       {
         "name": "Sierra",
         "winRate": "50%",
-        "pickRate": "15.5%",
-        "banRate": "21.7%"
+        "pickRate": "15.4%",
+        "banRate": "21.8%"
       },
       {
         "name": "Sojourn",
-        "winRate": "45%",
-        "pickRate": "11.5%",
+        "winRate": "45.1%",
+        "pickRate": "11.4%",
         "banRate": "0.6%"
       },
       {
         "name": "Soldier: 76",
-        "winRate": "47.3%",
+        "winRate": "47.1%",
         "pickRate": "14%",
         "banRate": "0.4%"
       },
       {
         "name": "Symmetra",
-        "winRate": "50%",
+        "winRate": "49.9%",
         "pickRate": "2.7%",
-        "banRate": "1.6%"
+        "banRate": "1.7%"
       },
       {
         "name": "Torbjörn",
-        "winRate": "52.6%",
-        "pickRate": "6.5%",
+        "winRate": "52.5%",
+        "pickRate": "6.6%",
         "banRate": "1.2%"
       },
       {
         "name": "Tracer",
-        "winRate": "50.6%",
-        "pickRate": "8.5%",
-        "banRate": "9.6%"
+        "winRate": "50.7%",
+        "pickRate": "8.4%",
+        "banRate": "9.9%"
       },
       {
         "name": "Vendetta",
-        "winRate": "53.1%",
-        "pickRate": "6.2%",
-        "banRate": "23.1%"
+        "winRate": "53%",
+        "pickRate": "5.9%",
+        "banRate": "22.6%"
       },
       {
         "name": "Venture",
-        "winRate": "52.3%",
+        "winRate": "52.4%",
         "pickRate": "2.6%",
         "banRate": "0.5%"
       },
@@ -1244,105 +1244,105 @@
         "name": "Widowmaker",
         "winRate": "50.6%",
         "pickRate": "7%",
-        "banRate": "14.4%"
+        "banRate": "14.7%"
       }
     ],
     "Support": [
       {
         "name": "Ana",
-        "winRate": "46.6%",
+        "winRate": "46.7%",
         "pickRate": "25.1%",
-        "banRate": "10.8%"
+        "banRate": "10.7%"
       },
       {
         "name": "Baptiste",
         "winRate": "45.7%",
-        "pickRate": "4.5%",
+        "pickRate": "4.6%",
         "banRate": "0.1%"
       },
       {
         "name": "Brigitte",
         "winRate": "53.7%",
-        "pickRate": "5.4%",
-        "banRate": "0.5%"
+        "pickRate": "5.5%",
+        "banRate": "0.6%"
       },
       {
         "name": "Doctrine",
-        "winRate": "49.4%",
-        "pickRate": "14.6%",
-        "banRate": "2.1%"
+        "winRate": "49.5%",
+        "pickRate": "13.6%",
+        "banRate": "1.8%"
       },
       {
         "name": "Illari",
-        "winRate": "51.6%",
+        "winRate": "51.4%",
         "pickRate": "4.6%",
         "banRate": "0.1%"
       },
       {
         "name": "Jetpack Cat",
-        "winRate": "48.2%",
-        "pickRate": "4.9%",
-        "banRate": "27.6%"
+        "winRate": "48.1%",
+        "pickRate": "4.8%",
+        "banRate": "26.8%"
       },
       {
         "name": "Juno",
-        "winRate": "51.2%",
-        "pickRate": "13.8%",
+        "winRate": "51.1%",
+        "pickRate": "14.1%",
         "banRate": "0.2%"
       },
       {
         "name": "Kiriko",
         "winRate": "46.7%",
-        "pickRate": "25.8%",
-        "banRate": "3.1%"
+        "pickRate": "26.2%",
+        "banRate": "3.2%"
       },
       {
         "name": "Lifeweaver",
-        "winRate": "48.9%",
-        "pickRate": "12.4%",
-        "banRate": "0.6%"
+        "winRate": "49%",
+        "pickRate": "12.6%",
+        "banRate": "0.8%"
       },
       {
         "name": "Lúcio",
-        "winRate": "51.6%",
-        "pickRate": "5.3%",
+        "winRate": "51.4%",
+        "pickRate": "5.2%",
         "banRate": "0.5%"
       },
       {
         "name": "Mercy",
         "winRate": "50.1%",
-        "pickRate": "17.2%",
+        "pickRate": "17.5%",
         "banRate": "9.2%"
       },
       {
         "name": "Mizuki",
         "winRate": "50.5%",
         "pickRate": "10.3%",
-        "banRate": "3.2%"
+        "banRate": "3.1%"
       },
       {
         "name": "Moira",
-        "winRate": "50.3%",
-        "pickRate": "30.3%",
-        "banRate": "8.1%"
+        "winRate": "50.2%",
+        "pickRate": "30.4%",
+        "banRate": "8.6%"
       },
       {
         "name": "Sombra",
         "winRate": "49.4%",
-        "pickRate": "9.2%",
-        "banRate": "7.3%"
+        "pickRate": "8.8%",
+        "banRate": "6.4%"
       },
       {
         "name": "Wuyang",
-        "winRate": "51%",
-        "pickRate": "5%",
+        "winRate": "50.8%",
+        "pickRate": "4.8%",
         "banRate": "0.1%"
       },
       {
         "name": "Zenyatta",
-        "winRate": "53.6%",
-        "pickRate": "11.5%",
-        "banRate": "2.6%"
+        "winRate": "53.7%",
+        "pickRate": "11.9%",
+        "banRate": "2.7%"
       }
     ]
   }
