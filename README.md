@@ -23,7 +23,7 @@ https://cycalo.github.io/ow-stats-data/ow_rates.json
 ```
 
 ## Data Format
-Each hero entry includes **pick**, **win**, and **ban** rates (strings with a `%` suffix), scraped from the competitive role-queue page (auto-detected `rq`).
+Each hero entry includes **pick**, **win**, and **ban** rates (strings with a `%` suffix), scraped from the competitive role-queue page (auto-detected `rq`). When Blizzard has not published enough data for a cell, that rate is the string `--` (Hudson's rates are `--` until the page has a sample).
 
 ```json
 {

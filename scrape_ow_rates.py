@@ -30,8 +30,11 @@ def rates_params(region: str, rq: str) -> dict[str, str]:
 
 
 def count_nonzero_bans(heroes: list[dict]) -> int:
-    """Quick Play always has 0% bans; competitive has many non-zero ban rates."""
-    return sum(1 for hero in heroes if hero["banRate"] != "0%")
+    """Quick Play always has 0% bans; competitive has many non-zero ban rates.
+
+    ``--`` means Blizzard has not published a rate yet, so it is not a ban.
+    """
+    return sum(1 for hero in heroes if hero["banRate"] not in ("0%", "--"))
 
 
 def rq_from_source_url(source_url: str) -> str | None:
@@ -170,6 +173,7 @@ DAMAGE_HEROES = [
     "Freja",
     "Genji",
     "Hanzo",
+    "Hudson",
     "Junkrat",
     "Mei",
     "Pharah",
@@ -212,7 +216,10 @@ HERO_NAMES_LONGEST_FIRST = sorted(
     reverse=True,
 )
 
-_TRIPLE_PCT = re.compile(r"^(\d+(?:\.\d+)?%)(\d+(?:\.\d+)?%)(\d+(?:\.\d+)?%)")
+# A published rate is a percentage. Blizzard uses "--" when there is not enough data
+# yet (a new hero such as Hudson shows three dashes: win, pick, ban).
+_RATE = r"(?:\d+(?:\.\d+)?%|--)"
+_TRIPLE_PCT = re.compile(rf"^({_RATE})({_RATE})({_RATE})")
 
 
 def parse_hero_stats(html_content, verbose: bool = True):
@@ -221,6 +228,9 @@ def parse_hero_stats(html_content, verbose: bool = True):
 
     The official table order in the scraped blob is: Win %, Pick %, Ban % (after each
     hero name). A leading ``Ban Rate`` label is stripped when present.
+
+    Each rate is a percentage string, or ``--`` when Blizzard has not published
+    enough data for that cell.
     """
     soup = BeautifulSoup(html_content, "html.parser")
     heroes = []
@@ -341,7 +351,7 @@ def roles_for(heroes: list[dict], region: str) -> dict[str, list[dict]]:
 
 
 def check_role_counts(roles: dict[str, list[dict]], region: str) -> None:
-    expected_counts = {"Tank": 15, "Damage": 23, "Support": 16}
+    expected_counts = {"Tank": 15, "Damage": 24, "Support": 16}
     for role, expected in expected_counts.items():
         actual = len(roles[role])
         if actual != expected:
